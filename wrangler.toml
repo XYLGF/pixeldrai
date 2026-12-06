@@ -1,0 +1,3 @@
+name = "pixeldrain"
+main = "./Worker.js"
+compatibility_date = "2026-12-06"
